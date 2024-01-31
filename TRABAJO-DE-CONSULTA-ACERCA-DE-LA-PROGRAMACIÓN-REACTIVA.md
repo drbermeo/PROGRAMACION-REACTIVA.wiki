@@ -1,5 +1,8 @@
 # Introdución 
 La programación reactiva se basa en la idea de flujos de datos, que son secuencias de eventos o cambios en el tiempo. Estos flujos pueden representar cualquier cosa, desde clics del usuario hasta actualizaciones de bases de datos o eventos de red. La mayoría de las implementaciones de programación reactiva trabajan con eventos asíncronos. En lugar de esperar activamente los cambios, se reacciona a los eventos a medida que ocurren.
+
+
+La programación reactiva es un paradigma de la programación asíncrona orientado al flujo de datos y la propagación del cambio.
 ## MANIFIESTO REACTIVO
 
 El Manifiesto Reactivo es un conjunto de principios y directrices que definen los valores fundamentales y las características clave de la programación reactiva. Este manifiesto fue presentado por primera vez en la Reactive Summit de 2013. Aquí tienes el Manifiesto Reactivo:
@@ -19,10 +22,19 @@ La comunicación entre componentes debe ser asincrónica mediante mensajes. Esto
 Estos principios del Manifiesto Reactivo reflejan la importancia de construir sistemas que sean altamente responsivos, resistentes a fallos, escalables y capaces de gestionar la comunicación asincrónica. La programación reactiva busca abordar los desafíos de los sistemas modernos, como la necesidad de gestionar grandes volúmenes de datos en tiempo real y proporcionar experiencias de usuario fluidas y eficientes.
 
 Además de estos principios fundamentales, el Manifiesto Reactivo también incluye una serie de características y propiedades específicas que se buscan en los sistemas reactivos, como la elasticidad, la consistencia eventual, la transparencia de ubicación y la movilidad. Estos elementos se suman a la visión general de cómo deberían ser construidos los sistemas para cumplir con los objetivos de la programación reactiva.
+
+
+Define las cuatro caracteristicas que debe tener toda aplicacion reactiva: responsivo.
+resilientes.
+orientado a mensajes.
+elastico.
+
 ## PATRÓN OBSERVER
 En el contexto de la programación reactiva, un "Observable" es una fuente de datos que emite eventos a lo largo del tiempo. Los "Observadores" son entidades que desean ser notificadas cuando ocurren cambios en el "Observable". Esta relación es similar al patrón de diseño "Observador" pero aplicado de manera más general y extensa.
 
 En el contexto de la programación reactiva, el patrón Observer es fundamental. En lugar de implementar manualmente el patrón Observer, a menudo se utilizan bibliotecas específicas de programación reactiva que proporcionan abstracciones para trabajar con flujos de eventos y observadores. Aquí, te mostraré un ejemplo simple utilizando la biblioteca reactive-streams en Scala. Reactive Streams es una iniciativa que proporciona estándares para la manipulación de flujos de datos reactivos entre componentes.
+Funcion: Captura ese flujo de datos y espera que alguien modifica para cambios. 
+Patron de diseño que observa lo que sucede en el flujo de datos y notifica a todos los observadores.  
 
 
 ## VENTAJAS Y DESVENTAJAS
@@ -128,5 +140,15 @@ TakeUntil:
 Descripción: Emite eventos hasta que otro flujo emite su primer evento.
 Ejemplo: observable.takeUntil(observableDeControl)
 Estos son solo algunos ejemplos de operadores en programación reactiva. La elección de operadores depende de los requisitos específicos del problema que estás abordando. La familiarización con estos operadores te permitirá trabajar de manera más eficiente con flujos de datos en entornos reactivos. Las bibliotecas reactivas populares como RxJava, RxJS, Reactor y Akka Streams proporcionan una amplia gama de operadores para facilitar el desarrollo en este paradigma.
+
+funciones puras que modifican el flujo de datos antes de llegar al observer.
+
+
+
+
 ## EJEMPLOS
+###Bibliografias
+https://www.youtube.com/watch?v=tUB3rNsMYAk
+https://www.youtube.com/watch?v=GNsixfN4cW4
+
 
