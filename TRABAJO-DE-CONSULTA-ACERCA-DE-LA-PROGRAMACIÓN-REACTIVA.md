@@ -2,33 +2,15 @@ La programación reactiva es un paradigma de la programación asíncrona orienta
 
 ## MANIFIESTO REACTIVO
 
-Es un conjunto de principios y directrices que definen los valores fundamentales y las características clave de la programación reactiva.Este manifiesto se originó como una respuesta a los desafíos presentados por la creciente necesidad de construir sistemas distribuidos, escalables y tolerantes a fallos.  Define las cuatro caracteristicas que debe tener toda aplicación reactiva:
+Es un conjunto de principios y directrices que definen los valores fundamentales y las características clave de la programación reactiva. Este manifiesto se originó como una respuesta a los desafíos presentados por la creciente necesidad de construir sistemas distribuidos, escalables y tolerantes a fallos. El manifiesto reactivo define las cuatro caracteristicas que debe tener toda aplicación reactiva:
 
 | **Características** | **Definición** |
 |-----------------------------|-----------------------------|
 | **Responsivos:**|  Los sistemas deben responder de manera rápida a los cambios en las condiciones, proporcionando un rendimiento predecible y consistente,es decir el sistema responde a un tiempo en la medida de lo posible. La responsividad es la piedra angular de la usabilidad y la utilidad, pero más que esto, la responsividad significa que los problemas pueden ser detectados con rapidez y tratados efectivamente.   |
-| **Resilientes:**  | Contenido de la celda 2,2   |
-| **Elásticos:**   | Contenido de la celda 3,2   |
-| **Orientados a Mensajes:**  | Contenido de la celda 3,2   |
-
-
-
-### I. Responsivo:
-
-
-### II. Resiliente:
-
-Los sistemas deben mantener la capacidad de respuesta incluso en situaciones de error. Esto implica la capacidad de recuperarse y manejar fallos de manera eficaz.
-### III. Elástico:
-
-La capacidad de los sistemas debe ser escalable, permitiendo el aprovisionamiento y la liberación dinámica de recursos según las demandas cambiantes.
-### IV. Orientado a Mensajes:
-
-La comunicación entre componentes debe ser asincrónica mediante mensajes. Esto facilita la creación de sistemas desacoplados y permite una mejor gestión de la concurrencia.
-Estos principios del Manifiesto Reactivo reflejan la importancia de construir sistemas que sean altamente responsivos, resistentes a fallos, escalables y capaces de gestionar la comunicación asincrónica. La programación reactiva busca abordar los desafíos de los sistemas modernos, como la necesidad de gestionar grandes volúmenes de datos en tiempo real y proporcionar experiencias de usuario fluidas y eficientes.
-
-Además de estos principios fundamentales, el Manifiesto Reactivo también incluye una serie de características y propiedades específicas que se buscan en los sistemas reactivos, como la elasticidad, la consistencia eventual, la transparencia de ubicación y la movilidad. Estos elementos se suman a la visión general de cómo deberían ser construidos los sistemas para cumplir con los objetivos de la programación reactiva.
-
+| **Resilientes:**  | Los sistemas deben mantener la capacidad de respuesta incluso en situaciones de error. Esto implica la capacidad de recuperarse y manejar fallos de manera eficaz. |
+| **Elásticos:**   | La capacidad de los sistemas debe ser escalable, permitiendo el aprovisionamiento y la liberación dinámica de recursos según las demandas cambiantes.  |
+| **Orientados a Mensajes:**  | La comunicación entre componentes debe ser asincrónica mediante mensajes. Esto facilita la creación de sistemas desacoplados y permite una mejor gestión de la concurrencia.
+Estos principios del Manifiesto Reactivo reflejan la importancia de construir sistemas que sean altamente responsivos, resistentes a fallos, escalables y capaces de gestionar la comunicación asincrónica. La programación reactiva busca abordar los desafíos de los sistemas modernos, como la necesidad de gestionar grandes volúmenes de datos en tiempo real y proporcionar experiencias de usuario fluidas y eficientes. |
 
 ## PATRÓN OBSERVER
 En el contexto de la programación reactiva, un "Observable" es una fuente de datos que emite eventos a lo largo del tiempo. Los "Observadores" son entidades que desean ser notificadas cuando ocurren cambios en el "Observable". Esta relación es similar al patrón de diseño "Observador" pero aplicado de manera más general y extensa.
