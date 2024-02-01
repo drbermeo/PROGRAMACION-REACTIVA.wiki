@@ -2,20 +2,20 @@ La programación reactiva es un paradigma de la programación asíncrona orienta
 
 ## MANIFIESTO REACTIVO
 
-El Manifiesto Reactivo es un conjunto de principios y directrices que definen los valores fundamentales y las características clave de la programación reactiva. También pueden ser considerados como un conjunto de principios de diseño arquitectónico para construir sistemas modernos que están bien preparados para satisfacer las crecientes demandas que enfrentan las aplicaciones hoy en día. Sus especificaciones se pueden encontrar en línea bajo el nombre de "Manifiesto Reactivo", tal como sigue a continuación:
+Es un conjunto de principios y directrices que definen los valores fundamentales y las características clave de la programación reactiva.Este manifiesto se originó como una respuesta a los desafíos presentados por la creciente necesidad de construir sistemas distribuidos, escalables y tolerantes a fallos.  Define las cuatro caracteristicas que debe tener toda aplicación reactiva:
 
-
-| Encabezado de la Columna 1 | Encabezado de la Columna 2 |
+| **Características** | **Definición** |
 |-----------------------------|-----------------------------|
-| Responsivos:| Contenido de la celda 1,2   |
-| Resilientes:  | Contenido de la celda 2,2   |
-| Elásticos:   | Contenido de la celda 3,2   |
+| **Responsivos:**|  Los sistemas deben responder de manera rápida a los cambios en las condiciones, proporcionando un rendimiento predecible y consistente,es decir el sistema responde a un tiempo en la medida de lo posible. La responsividad es la piedra angular de la usabilidad y la utilidad, pero más que esto, la responsividad significa que los problemas pueden ser detectados con rapidez y tratados efectivamente.   |
+| **Resilientes:**  | Contenido de la celda 2,2   |
+| **Elásticos:**   | Contenido de la celda 3,2   |
+| **Orientados a Mensajes:**  | Contenido de la celda 3,2   |
 
 
 
 ### I. Responsivo:
 
-Los sistemas deben responder de manera rápida a los cambios en las condiciones, proporcionando un rendimiento predecible y consistente.
+
 ### II. Resiliente:
 
 Los sistemas deben mantener la capacidad de respuesta incluso en situaciones de error. Esto implica la capacidad de recuperarse y manejar fallos de manera eficaz.
@@ -29,11 +29,6 @@ Estos principios del Manifiesto Reactivo reflejan la importancia de construir si
 
 Además de estos principios fundamentales, el Manifiesto Reactivo también incluye una serie de características y propiedades específicas que se buscan en los sistemas reactivos, como la elasticidad, la consistencia eventual, la transparencia de ubicación y la movilidad. Estos elementos se suman a la visión general de cómo deberían ser construidos los sistemas para cumplir con los objetivos de la programación reactiva.
 
-
-Define las cuatro caracteristicas que debe tener toda aplicacion reactiva: responsivo.
-resilientes.
-orientado a mensajes.
-elastico.
 
 ## PATRÓN OBSERVER
 En el contexto de la programación reactiva, un "Observable" es una fuente de datos que emite eventos a lo largo del tiempo. Los "Observadores" son entidades que desean ser notificadas cuando ocurren cambios en el "Observable". Esta relación es similar al patrón de diseño "Observador" pero aplicado de manera más general y extensa.
