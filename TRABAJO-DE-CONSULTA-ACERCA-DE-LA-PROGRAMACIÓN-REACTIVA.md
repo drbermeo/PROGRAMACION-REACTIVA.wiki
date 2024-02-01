@@ -7,7 +7,7 @@ Es un conjunto de principios y directrices que definen los valores fundamentales
 | **Características** | **Definición** |
 |-----------------------------|-----------------------------|
 | **Responsivos:**|  Los sistemas deben responder de manera rápida a los cambios en las condiciones, proporcionando un rendimiento predecible y consistente,es decir el sistema responde a un tiempo en la medida de lo posible. La responsividad es la piedra angular de la usabilidad y la utilidad, pero más que esto, la responsividad significa que los problemas pueden ser detectados con rapidez y tratados efectivamente.   |
-| **Resilientes:**  | Los sistemas deben mantener la capacidad de respuesta incluso en situaciones de error. Esto implica la capacidad de recuperarse y manejar fallos de manera eficaz. |
+| **Resilientes:**  | Los sistemas deben mantener la capacidad de respuesta incluso en situaciones de error. Esto implica la capacidad de recuperarse y manejar fallos de manera eficaz. La resiliencia asegura que el sistema pueda mantener su funcionalidad incluso en presencia de fallos, minimizando el impacto en la operación general. |
 | **Elásticos:**   | La capacidad de los sistemas debe ser escalable, permitiendo el aprovisionamiento y la liberación dinámica de recursos según las demandas cambiantes.  |
 | **Orientados a Mensajes:**  | La comunicación entre componentes debe ser asincrónica mediante mensajes. Esto facilita la creación de sistemas desacoplados y permite una mejor gestión de la concurrencia.|
 
