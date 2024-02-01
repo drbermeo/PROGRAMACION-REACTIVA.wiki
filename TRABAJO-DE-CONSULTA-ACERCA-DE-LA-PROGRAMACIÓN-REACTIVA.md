@@ -1,11 +1,16 @@
-# Introdución 
-La programación reactiva se basa en la idea de flujos de datos, que son secuencias de eventos o cambios en el tiempo. Estos flujos pueden representar cualquier cosa, desde clics del usuario hasta actualizaciones de bases de datos o eventos de red. La mayoría de las implementaciones de programación reactiva trabajan con eventos asíncronos. En lugar de esperar activamente los cambios, se reacciona a los eventos a medida que ocurren.
+La programación reactiva es un paradigma de la programación asíncrona orientado al flujo de datos y la propagación del cambio. Los flujos permiten trabajar con datos de manera asincrónica y reactiva, lo que es esencial para manejar eventos en tiempo real. En lugar de esperar activamente los cambios, se reacciona a los eventos a medida que ocurren. Estos flujos pueden representar cualquier cosa, desde clics del usuario hasta actualizaciones de bases de datos o eventos de red.
 
-
-La programación reactiva es un paradigma de la programación asíncrona orientado al flujo de datos y la propagación del cambio.
 ## MANIFIESTO REACTIVO
 
-El Manifiesto Reactivo es un conjunto de principios y directrices que definen los valores fundamentales y las características clave de la programación reactiva. Este manifiesto fue presentado por primera vez en la Reactive Summit de 2013. Aquí tienes el Manifiesto Reactivo:
+El Manifiesto Reactivo es un conjunto de principios y directrices que definen los valores fundamentales y las características clave de la programación reactiva. También pueden ser considerados como un conjunto de principios de diseño arquitectónico para construir sistemas modernos que están bien preparados para satisfacer las crecientes demandas que enfrentan las aplicaciones hoy en día. Sus especificaciones se pueden encontrar en línea bajo el nombre de "Manifiesto Reactivo", tal como sigue a continuación:
+
+
+| Encabezado de la Columna 1 | Encabezado de la Columna 2 |
+|-----------------------------|-----------------------------|
+| Contenido de la celda 1,1   | Contenido de la celda 1,2   |
+| Contenido de la celda 2,1   | Contenido de la celda 2,2   |
+| Contenido de la celda 3,1   | Contenido de la celda 3,2   |
+
 
 ### I. Responsivo:
 
