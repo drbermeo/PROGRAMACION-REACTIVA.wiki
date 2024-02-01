@@ -7,9 +7,10 @@ El Manifiesto Reactivo es un conjunto de principios y directrices que definen lo
 
 | Encabezado de la Columna 1 | Encabezado de la Columna 2 |
 |-----------------------------|-----------------------------|
-| Contenido de la celda 1,1   | Contenido de la celda 1,2   |
-| Contenido de la celda 2,1   | Contenido de la celda 2,2   |
-| Contenido de la celda 3,1   | Contenido de la celda 3,2   |
+| Responsivos:| Contenido de la celda 1,2   |
+| Resilientes:  | Contenido de la celda 2,2   |
+| Elásticos:   | Contenido de la celda 3,2   |
+
 
 
 ### I. Responsivo:
