@@ -11,16 +11,26 @@ Es un conjunto de principios y directrices que definen los valores fundamentales
 | **Elásticos:**   | La capacidad de los sistemas debe ser escalable, capaz de adaptarse dinámicamente a las cambiantes condiciones de carga y recursos. La elasticidad permite escalar el sistema  horizontal o verticalmente  según la demanda, garantizando un rendimiento óptimo y eficiencia en el uso de recursos.|
 | **Orientados a Mensajes:**  | La comunicación basada en mensajes facilita la creación de sistemas desacoplados y permite la escalabilidad al distribuir la carga de trabajo a través de mensajes asincrónicos, lo que asegura bajo acoplamiento, aislamiento y transparencia de ubicación.El uso del intercambio de mensajes explícito posibilita la gestión de la carga, la elasticidad, y el control de flujo, gracias al modelado y monitorización de las colas de mensajes en el sistema, y ​​la aplicación de contrapresión cuando sea necesario. 
 
-Estos principios del Manifiesto Reactivo reflejan la importancia de construir sistemas que sean altamente responsivos, resistentes a fallos, escalables y capaces de gestionar la comunicación asincrónica. La programación reactiva busca abordar los desafíos de los sistemas modernos, como la necesidad de gestionar grandes volúmenes de datos en tiempo real y proporcionar experiencias de usuario fluidas y eficientes. 
 ## PATRÓN OBSERVER
-En el contexto de la programación reactiva, un "Observable" es una fuente de datos que emite eventos a lo largo del tiempo. Los "Observadores" son entidades que desean ser notificadas cuando ocurren cambios en el "Observable". Esta relación es similar al patrón de diseño "Observador" pero aplicado de manera más general y extensa.
+![](https://refactoring.guru/images/patterns/content/observer/observer.png?id=6088e31e1b0d4a417506a66614dcf065)
+ 
+**También llamado:** Observador, Publicación-Suscripción, Modelo-patrón, Event-Subscriber, Listener.
 
-En el contexto de la programación reactiva, el patrón Observer es fundamental. En lugar de implementar manualmente el patrón Observer, a menudo se utilizan bibliotecas específicas de programación reactiva que proporcionan abstracciones para trabajar con flujos de eventos y observadores. Aquí, te mostraré un ejemplo simple utilizando la biblioteca reactive-streams en Scala. Reactive Streams es una iniciativa que proporciona estándares para la manipulación de flujos de datos reactivos entre componentes.
-Funcion: Captura ese flujo de datos y espera que alguien modifica para cambios. 
-Patron de diseño que observa lo que sucede en el flujo de datos y notifica a todos los observadores.  
+**Observer**  es un patrón de diseño de comportamiento que te permite definir un mecanismo de suscripción para notificar a varios objetos sobre cualquier evento que le suceda al objeto que están observando.
+
+Este patrón se encuentra en la categoría de patrones de comportamiento y es particularmente útil en el desarrollo de sistemas donde la modificación en un objeto debe provocar cambios en otros objetos sin acoplarlos de manera directa.
+
+**Componentes del Patrón Observer:**
+ 
+El patrón Observer trabaja con dos tipos de actores: por un lado, **el sujeto**, es decir, el objeto cuyo estado quiere vigilarse a largo plazo. Por otro lado, están los objetos **observadores**, que han de ser informados de cualquier cambio en el sujeto. Sin el patrón Observer, los objetos observadores tendrían que solicitar al sujeto regularmente que les envíe actualizaciones acerca de su estado (actualizaciones de estado). 
+A la vez hay otros componentes como : 
+*  **Concreto de Sujeto (Concrete Subject):** es una implementación específica del "Sujeto". Esta clase concreta no solo representa un objeto observado, sino que también implementa la lógica específica del dominio asociada con ese objeto. Por ejemplo, si estamos implementando un reloj como sujeto, el "Concreto de Sujeto" podría manejar la lógica para el avance del tiempo.
+* **Concreto de Observador (Concrete Observer):** es una implementación específica del "Observador". Esta clase concreta define cómo debe reaccionar cuando recibe una notificación del "Sujeto" sobre cambios en su estado. 
+
+## TABLA COMPARATIVA DE LAS VENTAJAS Y DESVENTAJAS DE LA PROGRAMACIÓN REACTIVA
+![image](https://github.com/drbermeo/PROGRAMACION-REACTIVA/assets/20620067/4e8b9c4c-e09d-44a0-a83e-e4fe7a28d070)
 
 
-## VENTAJAS Y DESVENTAJAS
 La programación reactiva ofrece diversas ventajas y desventajas. A continuación, se presentan algunas de las más importantes:
 
 Ventajas:
@@ -133,5 +143,7 @@ funciones puras que modifican el flujo de datos antes de llegar al observer.
 ###Bibliografias
 https://www.youtube.com/watch?v=tUB3rNsMYAk
 https://www.youtube.com/watch?v=GNsixfN4cW4
+https://ferestrepoca.github.io/paradigmas-de-programacion/reactive/reactive_teoria/index.html
+
 
 
