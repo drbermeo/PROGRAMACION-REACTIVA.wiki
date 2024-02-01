@@ -10,6 +10,7 @@ Es un conjunto de principios y directrices que definen los valores fundamentales
 | **Resilientes:**  | Los sistemas deben mantener la capacidad de respuesta incluso en situaciones de error. Esto implica la capacidad de recuperarse y manejar fallos de manera eficaz. |
 | **Elásticos:**   | La capacidad de los sistemas debe ser escalable, permitiendo el aprovisionamiento y la liberación dinámica de recursos según las demandas cambiantes.  |
 | **Orientados a Mensajes:**  | La comunicación entre componentes debe ser asincrónica mediante mensajes. Esto facilita la creación de sistemas desacoplados y permite una mejor gestión de la concurrencia.|
+
 Estos principios del Manifiesto Reactivo reflejan la importancia de construir sistemas que sean altamente responsivos, resistentes a fallos, escalables y capaces de gestionar la comunicación asincrónica. La programación reactiva busca abordar los desafíos de los sistemas modernos, como la necesidad de gestionar grandes volúmenes de datos en tiempo real y proporcionar experiencias de usuario fluidas y eficientes. 
 ## PATRÓN OBSERVER
 En el contexto de la programación reactiva, un "Observable" es una fuente de datos que emite eventos a lo largo del tiempo. Los "Observadores" son entidades que desean ser notificadas cuando ocurren cambios en el "Observable". Esta relación es similar al patrón de diseño "Observador" pero aplicado de manera más general y extensa.
