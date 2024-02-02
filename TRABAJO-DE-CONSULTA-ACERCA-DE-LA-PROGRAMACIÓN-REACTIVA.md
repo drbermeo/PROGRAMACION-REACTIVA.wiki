@@ -68,8 +68,12 @@ Es un framework web reactiva y escalable basado en el modelo de actores. Proporc
 
 ## OPERADORES
 
-En programación reactiva, los operadores son funciones o métodos que se aplican a flujos de datos para transformar, filtrar, combinar o manipular esos flujos de manera declarativa. Estos operadores permiten trabajar con flujos de eventos de manera más eficiente y expresiva.
- A continuación, se detallan algunos operadores comunes en el contexto de ReactiveX, que es una biblioteca para programación reactiva que proporciona una interfaz común para múltiples lenguajes de programación:
+En programación reactiva, los operadores son funciones o métodos que se aplican a flujos de datos para transformar, filtrar, combinar o manipular esos flujos de manera declarativa. Estos operadores permiten trabajar con flujos de eventos de manera más eficiente y expresiva. La programación reactiva brinda a los desarrolladores una amplia variedad de operadores que pueden ser seleccionados y combinados para modelar la lógica de la aplicación de manera efectiva. La elección de operadores y su secuencia depende directamente de los requisitos y objetivos específicos de la aplicación que están siendo desarrollados.
+
+
+
+ A continuación, se detallan algunos operadores comunes en el contexto de ReactiveX:
+
 
 Map:
 
