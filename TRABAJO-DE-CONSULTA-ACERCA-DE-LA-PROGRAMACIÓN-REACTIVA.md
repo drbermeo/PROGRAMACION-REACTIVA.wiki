@@ -100,8 +100,8 @@ Algunos ejemplos de aplicaciones o sistemas que requieren de implementación de 
 
 ### CÓDIGO EN SCALA
 
-'''scala
+``` scala
 
-'''
+```
 
 
