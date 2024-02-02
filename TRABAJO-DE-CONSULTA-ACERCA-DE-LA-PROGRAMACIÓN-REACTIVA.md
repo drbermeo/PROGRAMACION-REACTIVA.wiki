@@ -36,10 +36,37 @@ En **Scala** : La programación reactiva en Scala  ofrece varias ventajas y desv
 
 ![image](https://github.com/drbermeo/PROGRAMACION-REACTIVA/assets/20620067/6476b9ec-2c57-49f9-aba1-ab141447141d)
  
-
-
 ## FRAMEWORKS REACTIVOS
-Existen varias bibliotecas y frameworks que facilitan la implementación de la programación reactiva en diferentes lenguajes de programación. Algunos ejemplos incluyen RxJava, RxJS, Reactor y Akka.
+
+Estos frameworks reactivos proporcionan herramientas y abstracciones que facilitan la implementación de sistemas reactivos, permitiendo a los desarrolladores trabajar con flujos de datos asincrónicos y construir aplicaciones que sean escalables, resilientes y responsivas. La elección de un marco específico dependerá de los requisitos del proyecto y de las preferencias tecnológicas del equipo de desarrollo.
+
+Existen varias bibliotecas y frameworks que facilitan la implementación de la programación reactiva en diferentes lenguajes de programación.
+
+1. **Reactor:**
+
+Es un framework reactivo desarrollado por Pivotal y se utiliza comúnmente en aplicaciones Java. Proporciona una implementación del modelo de programación reactiva basado en el patrón Reactor. Tambien tiene integraciones con Kotlin.
+
+2. **Akka:**
+
+Es un toolkit y framework para construir sistemas concurrentes y distribuidos. Utiliza el modelo de actores para abordar problemas de concurrencia y escalabilidad en sistemas reactivos. Akka se puede utilizar con dos lenguajes de programación principales: Scala y Java. 
+
+3. **RxJava:**
+
+Es una extensión de la biblioteca ReactiveX para Java, que implementa el patrón de Observador (Observer) y proporciona un conjunto de operadores para trabajar con secuencias de datos asincrónicos. Se utiliza en la programación con Java.
+
+4. **Spring Reactor:**
+
+Es una parte del proyecto Spring Framework que ofrece un modelo de programación reactiva para construir sistemas basados en mensajes. Se puede utilizar con dos lenguajes de programación principales: Java y Kotlin.
+
+5. **Vert.x:**
+
+Es un toolkit para construir aplicaciones reactivas y escalables en la máquina virtual de Java. Ofrece un modelo de concurrencia basado en el sistema de actores y permite la creación de aplicaciones reactivas en varios lenguajes: Java, JavaScript (Node.js), Groovy, Ruby, Ceylon, y Scala.
+
+6. **Play Framework:**
+
+Es un framework web reactiva y escalable basado en el modelo de actores. Proporciona herramientas para el desarrollo de aplicaciones web y APIs REST de manera reactiva. Play Framework se puede utilizar con dos lenguajes de programación principales: Scala y Java. 
+
+
 ## OPERADORES
 En programación reactiva, los operadores son funciones o métodos que se aplican a flujos de datos (también conocidos como observables) para transformar, filtrar, combinar o manipular esos flujos de manera declarativa. Estos operadores permiten trabajar con flujos de eventos de manera más eficiente y expresiva. A continuación, se presentan algunos operadores comunes utilizados en programación reactiva:
 
