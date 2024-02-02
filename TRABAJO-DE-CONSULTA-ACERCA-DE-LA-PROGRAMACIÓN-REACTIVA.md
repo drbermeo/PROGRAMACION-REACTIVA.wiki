@@ -66,9 +66,12 @@ Es un toolkit para construir aplicaciones reactivas y escalables en la máquina 
 
 Es un framework web reactiva y escalable basado en el modelo de actores. Proporciona herramientas para el desarrollo de aplicaciones web y APIs REST de manera reactiva. Play Framework se puede utilizar con dos lenguajes de programación principales: Scala y Java. 
 
-
 ## OPERADORES
-En programación reactiva, los operadores son funciones o métodos que se aplican a flujos de datos (también conocidos como observables) para transformar, filtrar, combinar o manipular esos flujos de manera declarativa. Estos operadores permiten trabajar con flujos de eventos de manera más eficiente y expresiva. A continuación, se presentan algunos operadores comunes utilizados en programación reactiva:
+
+En programación reactiva, los operadores son funciones o métodos que se aplican a flujos de datos para transformar, filtrar, combinar o manipular esos flujos de manera declarativa. Estos operadores permiten trabajar con flujos de eventos de manera más eficiente y expresiva.
+ A continuación, se detallan algunos operadores comunes en el contexto de ReactiveX, que es una biblioteca para programación reactiva que proporciona una interfaz común para múltiples lenguajes de programación:
+
+Map:
 
 Operadores Básicos:
 Map:
