@@ -70,64 +70,18 @@ Es un framework web reactiva y escalable basado en el modelo de actores. Proporc
 
 En programación reactiva, los operadores son funciones o métodos que se aplican a flujos de datos para transformar, filtrar, combinar o manipular esos flujos de manera declarativa. Estos operadores permiten trabajar con flujos de eventos de manera más eficiente y expresiva. La programación reactiva brinda a los desarrolladores una amplia variedad de operadores que pueden ser seleccionados y combinados para modelar la lógica de la aplicación de manera efectiva. La elección de operadores y su secuencia depende directamente de los requisitos y objetivos específicos de la aplicación que están siendo desarrollados.
 
+Entre ellos existe:
+* map: Transforma cada elemento del flujo aplicando una función.
+Uso: observable.map(x => transformar(x))
+* filter: Filtra los elementos del flujo basándose en una condición.
+Uso: observable.filter(x => condicion(x))
+* merge: Combina múltiples flujos en uno solo, emitiendo eventos de todos los flujos.
+* concat:Concatena múltiples flujos en uno solo, emitiendo eventos de un flujo antes de pasar al siguiente.
+* zip: Combina elementos correspondientes de múltiples flujos en pares.
+* flatMap (o mergeMap): Aplica una función a cada elemento del flujo, produciendo un nuevo flujo, y "aplana" los resultados.
+* debounce: Ignora eventos que ocurren en rápida sucesión y emite solo el último evento después de un periodo de tiempo.
+* scan: Acumula valores de manera acumulativa aplicando una función a cada elemento del flujo.
 
-
- A continuación, se detallan algunos operadores comunes en el contexto de ReactiveX:
-
-
-Map:
-
-Operadores Básicos:
-Map:
-
-Descripción: Transforma cada elemento del flujo de datos aplicando una función.
-Ejemplo: observable.map(x => x * 2)
-Filter:
-
-Descripción: Filtra los elementos del flujo de datos según una condición.
-Ejemplo: observable.filter(x => x > 0)
-Scan:
-
-Descripción: Acumula los elementos del flujo de datos aplicando una función acumulativa.
-Ejemplo: observable.scan((acc, value) => acc + value, 0)
-Merge:
-
-Descripción: Combina múltiples flujos de datos en uno solo, emitiendo eventos de todos los flujos.
-Ejemplo: Observable.merge(observable1, observable2)
-Operadores Temporales:
-Debounce:
-
-Descripción: Retrasa la emisión de eventos hasta que transcurre un período de tiempo sin nuevos eventos.
-Ejemplo: observable.debounce(500)
-Throttle:
-
-Descripción: Emite un evento y luego ignora eventos subsiguientes durante un período de tiempo.
-Ejemplo: observable.throttle(1000)
-Interval:
-
-Descripción: Emite eventos en intervalos regulares de tiempo.
-Ejemplo: Observable.interval(1000)
-Operadores de Combinación:
-Concat:
-
-Descripción: Concatena múltiples flujos de datos, emitiendo eventos en orden.
-Ejemplo: Observable.concat(observable1, observable2)
-Zip:
-
-Descripción: Combina eventos de múltiples flujos en pares, emitiendo un nuevo par cada vez que se reciben eventos en todos los flujos.
-Ejemplo: Observable.zip(observable1, observable2, (x, y) => x + y)
-Operadores de Control de Flujo:
-SwitchMap:
-
-Descripción: Transforma cada elemento del flujo en otro flujo y se suscribe al último, cancelando la suscripción al flujo anterior.
-Ejemplo: observable.switchMap(x => getNuevoObservable(x))
-TakeUntil:
-
-Descripción: Emite eventos hasta que otro flujo emite su primer evento.
-Ejemplo: observable.takeUntil(observableDeControl)
-Estos son solo algunos ejemplos de operadores en programación reactiva. La elección de operadores depende de los requisitos específicos del problema que estás abordando. La familiarización con estos operadores te permitirá trabajar de manera más eficiente con flujos de datos en entornos reactivos. Las bibliotecas reactivas populares como RxJava, RxJS, Reactor y Akka Streams proporcionan una amplia gama de operadores para facilitar el desarrollo en este paradigma.
-
-funciones puras que modifican el flujo de datos antes de llegar al observer.
 
 ## EJEMPLOS
 Algunos ejemplos de aplicaciones o sistemas que requieren de implementación de la programación reactiva son: 
@@ -137,10 +91,11 @@ Algunos ejemplos de aplicaciones o sistemas que requieren de implementación de 
 * Aplicaciones que deben recuperarse de fallos sin afectar la experiencia del usuario.
 * Sistemas donde los cambios en un componente no afectan directamente a otros componentes.
 
-###Bibliografias
-https://www.youtube.com/watch?v=tUB3rNsMYAk
-https://www.youtube.com/watch?v=GNsixfN4cW4
-https://ferestrepoca.github.io/paradigmas-de-programacion/reactive/reactive_teoria/index.html
+### Bibliografias
+[¿Qué es la programación reactiva?](https://www.youtube.com/watch?v=tUB3rNsMYAk)
+[¿Qué es la Programación Reactiva?](https://www.youtube.com/watch?v=GNsixfN4cW4)
+[Programación Reactiva](https://ferestrepoca.github.io/paradigmas-de-programacion/reactive/reactive_teoria/index.html)
+
 
 
 
