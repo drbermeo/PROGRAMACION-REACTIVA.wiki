@@ -1,3 +1,4 @@
+
 La programación reactiva es un paradigma de la programación asíncrona orientado al flujo de datos y la propagación del cambio. Los flujos permiten trabajar con datos de manera asincrónica y reactiva, lo que es esencial para manejar eventos en tiempo real. En lugar de esperar activamente los cambios, se reacciona a los eventos a medida que ocurren. Estos flujos pueden representar cualquier cosa, desde clics del usuario hasta actualizaciones de bases de datos o eventos de red.
 
 ## MANIFIESTO REACTIVO
@@ -31,54 +32,12 @@ A la vez hay otros componentes como :
 ![image](https://github.com/drbermeo/PROGRAMACION-REACTIVA/assets/20620067/4e8b9c4c-e09d-44a0-a83e-e4fe7a28d070)
 
 
-La programación reactiva ofrece diversas ventajas y desventajas. A continuación, se presentan algunas de las más importantes:
+En **Scala** : La programación reactiva en Scala  ofrece varias ventajas y desventajas, dependiendo del contexto y los requisitos específicos del proyecto. Aquí tienes algunas de ellas:
 
-Ventajas:
-Responsividad y Experiencia del Usuario:
+![image](https://github.com/drbermeo/PROGRAMACION-REACTIVA/assets/20620067/6476b9ec-2c57-49f9-aba1-ab141447141d)
+ 
 
-Ventaja: Permite construir interfaces de usuario altamente responsivas y fluidas al manejar eventos y actualizaciones en tiempo real.
-Ejemplo: Aplicaciones web interactivas que actualizan datos automáticamente sin necesidad de recargar la página.
-Manejo Eficiente de Flujos de Datos:
 
-Ventaja: Facilita la gestión eficiente de flujos de datos asincrónicos, como eventos de red, actualizaciones de bases de datos, etc.
-Ejemplo: Sistemas de transmisión de datos en tiempo real, aplicaciones de monitoreo en tiempo real.
-Escalabilidad:
-
-Ventaja: Ofrece una arquitectura escalable que se adapta bien a sistemas distribuidos y concurrentes.
-Ejemplo: Sistemas que deben manejar un gran número de conexiones concurrentes.
-Manejo de Errores y Resiliencia:
-
-Ventaja: Proporciona mecanismos para gestionar errores de manera más efectiva y mantener la resiliencia del sistema.
-Ejemplo: Aplicaciones que deben recuperarse de fallos sin afectar la experiencia del usuario.
-Desacoplamiento de Componentes:
-
-Ventaja: Facilita el desacoplamiento entre componentes, lo que mejora la modularidad y la mantenibilidad del código.
-Ejemplo: Sistemas donde los cambios en un componente no afectan directamente a otros componentes.
-Composición Funcional:
-
-Ventaja: Permite la composición funcional de operaciones en flujos de datos, facilitando la construcción y comprensión del código.
-Ejemplo: Transformaciones declarativas en flujos de datos utilizando operadores reactivos.
-Desventajas:
-Curva de Aprendizaje:
-
-Desventaja: Puede tener una curva de aprendizaje pronunciada, especialmente para desarrolladores acostumbrados a enfoques más tradicionales.
-Ejemplo: Adaptarse a nuevos conceptos y abstracciones en bibliotecas reactivas.
-Complejidad en la Depuración:
-
-Desventaja: La asincronía y la complejidad en la gestión de flujos pueden dificultar la depuración y el seguimiento de la lógica del programa.
-Ejemplo: Identificación de errores en flujos asincrónicos.
-Costo Computacional Adicional:
-
-Desventaja: Puede haber un costo computacional adicional asociado con la administración de flujos reactivos.
-Ejemplo: Sobrecarga en el rendimiento al gestionar grandes cantidades de eventos.
-Complejidad de Implementación:
-
-Desventaja: La implementación de patrones reactivos puede requerir más código y complejidad en comparación con enfoques más tradicionales.
-Ejemplo: Necesidad de gestionar observadores, suscripciones, y otros elementos en sistemas reactivos.
-Potencial Abuso de Conceptos:
-
-Desventaja: Puede haber un riesgo de abusar de los conceptos reactivos, lo que podría llevar a un código difícil de entender y mantener.
-Ejemplo: Uso excesivo de operadores reactivos sin una justificación clara.
 ## FRAMEWORKS REACTIVOS
 Existen varias bibliotecas y frameworks que facilitan la implementación de la programación reactiva en diferentes lenguajes de programación. Algunos ejemplos incluyen RxJava, RxJS, Reactor y Akka.
 ## OPERADORES
@@ -136,10 +95,14 @@ Estos son solo algunos ejemplos de operadores en programación reactiva. La elec
 
 funciones puras que modifican el flujo de datos antes de llegar al observer.
 
-
-
-
 ## EJEMPLOS
+Algunos ejemplos de aplicaciones o sistemas que requieren de implementación de la programación reactiva son: 
+* Aplicaciones web interactivas que actualizan datos automáticamente sin necesidad de recargar la página.
+* Sistemas de transmisión de datos en tiempo real, aplicaciones de monitoreo en tiempo real.
+* Sistemas que deben manejar un gran número de conexiones concurrentes.
+* Aplicaciones que deben recuperarse de fallos sin afectar la experiencia del usuario.
+* Sistemas donde los cambios en un componente no afectan directamente a otros componentes.
+
 ###Bibliografias
 https://www.youtube.com/watch?v=tUB3rNsMYAk
 https://www.youtube.com/watch?v=GNsixfN4cW4
