@@ -100,11 +100,34 @@ Algunos ejemplos de aplicaciones o sistemas que requieren de implementación de 
 
 ### CÓDIGO EN SCALA
 
+En el archivo **build.sbt**, agrega la dependencia para Akka Streams:
 ```scala
-case class EmitNumber(value: Int)
+libraryDependencies += "com.typesafe.akka" %% "akka-stream" % "2.6.20"
+```
+Crea un archivo  de objeto Scala y agrega el siguiente código:
+```scala
+/* Información del Código:
+Es un programa simple en el cual el Emisor envía números al Observador, y al
+final del flujo, el Observador imprime un mensaje y termina el sistema de actores*/
 
-  case class Subscribe(observer: ActorRef)
+// Importación de Paquetes
+import akka.actor.{Actor, ActorRef, ActorSystem, Props}
 
+// Definición de Mensajes
+case class NuevoValor(value: Int)
+case object FinFlujo
+case object EmitirNumeros
+
+// Actor Observador
+class Observador extends Actor {
+  def receive: Receive = {
+    case NuevoValor(value) =>
+      println(s"Observador: Nuevo valor recibido: $value")
+    case FinFlujo =>
+      println("Observador: Fin del flujo")
+      context.system.terminate()
+  }
+}
 ```
 
 
